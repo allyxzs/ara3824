@@ -1,0 +1,10 @@
+name: ara3824
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Getting Around Guide — interactive guide to accessible urban mobility good practices with examples and frequently asked questions (ARA 3824, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3824:
+    main: src/main.cr
